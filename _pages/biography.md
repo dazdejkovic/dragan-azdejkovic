@@ -1,8 +1,8 @@
 ---
 layout: page
-permalink: /biografija/
+permalink: /stara-biografija/
 title: Biografija
-nav: true
+nav: false
 nav_order: 1
 description: Obrazovanje, akademsko iskustvo i istraživačke oblasti.
 ---
